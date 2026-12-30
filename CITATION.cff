@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the exact commit used and credit the upstream projects listed in NOTICE.md."
+title: "Basalt Native LoRA"
+type: software
+authors:
+  - name: "KEGASHI114"
+repository-code: "https://github.com/KEGASHI114/basalt-native-lora"
+license: MIT
+keywords:
+  - LoRA
+  - CUDA
+  - Qwen4
+  - quantized inference
